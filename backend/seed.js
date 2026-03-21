@@ -94,7 +94,7 @@ const seedDatabase = async () => {
     const today = new Date().toISOString().split('T')[0];
     createdStudents.forEach(student => {
       attendanceRecords.push({
-        student: student._id,
+        student: student._id
         teacher: createdTeachers[0]._id,
         date: today,
         status: Math.random() > 0.1 ? 'present' : 'absent', // 90% present
